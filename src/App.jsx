@@ -55,7 +55,7 @@ function Layout() {
 
 export default function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/fyr24">
       <Layout />
     </BrowserRouter>
   )

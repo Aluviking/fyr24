@@ -1,5 +1,7 @@
 import { Compass, Wrench, ClipboardList, Pen, BarChart2, Search } from 'lucide-react'
 
+const B = import.meta.env.BASE_URL
+
 export const services = [
   {
     id: 'arquitectura',
@@ -15,7 +17,7 @@ export const services = [
       'Revisión y ajustes ilimitados',
       'Asesoría de materiales',
     ],
-    img: '/img/arquitectura-fachadas-bogota.jpg',
+    img: B + 'img/arquitectura-fachadas-bogota.jpg',
     national: true,
   },
   {
@@ -32,7 +34,7 @@ export const services = [
       'Supervisión técnica en obra',
       'Certificaciones estructurales',
     ],
-    img: '/img/ingeniera-fachadas-bogota.jpg',
+    img: B + 'img/ingeniera-fachadas-bogota.jpg',
     national: true,
   },
   {
@@ -49,7 +51,7 @@ export const services = [
       'Informes de interventoría',
       'Resolución de conflictos técnicos',
     ],
-    img: '/img/consultoria-interventoria-fachadas.jpg',
+    img: B + 'img/consultoria-interventoria-fachadas.jpg',
     national: false,
   },
   {
@@ -66,7 +68,7 @@ export const services = [
       'Adaptación a identidad corporativa',
       'Seguimiento hasta la entrega',
     ],
-    img: '/img/diseno-fachadas-bogota.jpg',
+    img: B + 'img/diseno-fachadas-bogota.jpg',
     national: true,
   },
   {
@@ -83,7 +85,7 @@ export const services = [
       'Control de presupuesto',
       'Gestión de subcontratistas',
     ],
-    img: '/img/gestion-proyectos-fachadas-bogota.jpg',
+    img: B + 'img/gestion-proyectos-fachadas-bogota.jpg',
     national: false,
   },
   {
@@ -100,7 +102,7 @@ export const services = [
       'Estrategia de posicionamiento',
       'Tendencias internacionales aplicadas',
     ],
-    img: '/img/investigacion-analisis-marketing-fachadas.jpg',
+    img: B + 'img/investigacion-analisis-marketing-fachadas.jpg',
     national: false,
   },
 ]

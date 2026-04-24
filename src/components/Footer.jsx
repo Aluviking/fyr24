@@ -21,7 +21,7 @@ export default function Footer() {
           {/* Col 1: Brand */}
           <div className="sm:col-span-2 lg:col-span-1">
             <Link to="/">
-              <img src="/img/FYR.png" alt="FYR Fachadas y Recubrimientos" className="h-10 w-auto brightness-200 mb-5" />
+              <img src={`${import.meta.env.BASE_URL}img/FYR.png`} alt="FYR Fachadas y Recubrimientos" className="h-10 w-auto brightness-200 mb-5" />
             </Link>
             <p className="text-white/50 text-sm font-body leading-relaxed mb-6">
               Diseño, suministro e instalación de fachadas de alto nivel en Bogotá, Colombia. Más de 22 años transformando espacios arquitectónicos.

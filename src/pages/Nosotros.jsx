@@ -33,7 +33,7 @@ export default function Nosotros() {
       <PageBanner
         title="Nosotros"
         subtitle="Más de 22 años transformando la arquitectura comercial de Colombia."
-        img="/img/EQ.jpeg"
+        img={`${import.meta.env.BASE_URL}img/EQ.jpeg`}
         eyebrow="FYR Fachadas & Recubrimientos"
       />
 
@@ -72,7 +72,7 @@ export default function Nosotros() {
 
             <ScrollReveal delay={0.2} className="relative">
               <div className="aspect-square overflow-hidden rounded-2xl">
-                <img src="/img/OFICINA.jpeg" alt="FYR Equipo" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" />
+                <img src={`${import.meta.env.BASE_URL}img/OFICINA.jpeg`} alt="FYR Equipo" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" />
               </div>
               <div className="absolute bottom-4 left-4 bg-brand-red rounded-2xl p-5">
                 <p className="font-heading font-bold text-3xl text-white leading-none">+22</p>

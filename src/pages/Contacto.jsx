@@ -35,7 +35,7 @@ export default function Contacto() {
       <PageBanner
         title="Contacto"
         subtitle="Estamos atentos a cualquier información que requiera acerca de nuestro trabajo."
-        img="/img/diseno-fachadas-bogota.jpg"
+        img={`${import.meta.env.BASE_URL}img/diseno-fachadas-bogota.jpg`}
         eyebrow="Hablemos"
       />
 

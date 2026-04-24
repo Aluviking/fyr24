@@ -171,15 +171,15 @@ function AboutSection() {
           <ScrollReveal delay={0.2}>
             <div className="grid grid-cols-2 gap-3 h-[460px] lg:h-[520px]">
               <div className="row-span-2 overflow-hidden rounded-2xl">
-                <img src="/img/arquitectura-fachadas-bogota.jpg" alt="FYR Arquitectura"
+                <img src={`${import.meta.env.BASE_URL}img/arquitectura-fachadas-bogota.jpg`} alt="FYR Arquitectura"
                   className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" />
               </div>
               <div className="overflow-hidden rounded-2xl">
-                <img src="/img/aluminio-compuesto-o-alucobond.jpg" alt="Alucobond"
+                <img src={`${import.meta.env.BASE_URL}img/aluminio-compuesto-o-alucobond.jpg`} alt="Alucobond"
                   className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" />
               </div>
               <div className="overflow-hidden rounded-2xl">
-                <img src="/img/fachadas-alucobond-bogota.jpg" alt="Fachadas Bogotá"
+                <img src={`${import.meta.env.BASE_URL}img/fachadas-alucobond-bogota.jpg`} alt="Fachadas Bogotá"
                   className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" />
               </div>
             </div>
@@ -253,7 +253,7 @@ function AlucobondFeature() {
     <section className="py-10 bg-light-2">
       <div className="container-main">
         <div className="relative rounded-3xl overflow-hidden bg-dark min-h-[520px] lg:min-h-[580px]">
-          <img src="/img/aluminio-compuesto-o-alucobond.jpg" alt="Alucobond"
+          <img src={`${import.meta.env.BASE_URL}img/aluminio-compuesto-o-alucobond.jpg`} alt="Alucobond"
             className="absolute inset-0 w-full h-full object-cover opacity-30" />
           <div className="absolute inset-0 bg-gradient-to-r from-dark via-dark/80 to-dark/20" />
 
@@ -450,7 +450,7 @@ function CtaSection() {
       <div className="container-main">
         <ScrollReveal>
           <div className="rounded-3xl bg-dark relative overflow-hidden p-12 lg:p-20 text-center">
-            <img src="/img/fachadas-diferentes-materiales.jpg" alt=""
+            <img src={`${import.meta.env.BASE_URL}img/fachadas-diferentes-materiales.jpg`} alt=""
               className="absolute inset-0 w-full h-full object-cover opacity-10" />
             <div className="absolute inset-0 bg-gradient-to-br from-dark via-dark to-dark-3" />
             <div className="relative z-10">

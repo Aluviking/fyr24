@@ -12,7 +12,7 @@ export default function Servicios() {
       <PageBanner
         title="Servicios"
         subtitle="Prestamos el servicio de suministro e instalación de materiales livianos para acabados arquitectónicos."
-        img="/img/arquitectura-fachadas-bogota.jpg"
+        img={`${import.meta.env.BASE_URL}img/arquitectura-fachadas-bogota.jpg`}
         eyebrow="Lo que hacemos"
       />
 

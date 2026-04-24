@@ -29,7 +29,7 @@ export default function Proyectos() {
       <PageBanner
         title="Proyectos"
         subtitle="Más de 1.000 proyectos realizados en Colombia. Galería de nuestro portafolio arquitectónico."
-        img="/img/fachadas-diferentes-materiales.jpg"
+        img={`${import.meta.env.BASE_URL}img/fachadas-diferentes-materiales.jpg`}
         eyebrow="Portafolio"
       />
 

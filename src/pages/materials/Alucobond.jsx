@@ -11,11 +11,12 @@ const WA_LINK = "https://api.whatsapp.com/send?phone=573182545222&text=Hola,%20e
 const material = materials.find(m => m.id === 'alucobond')
 const galleryImages = material.gallery.map((img, i) => ({ id: i, img, title: `Alucobond — Proyecto ${i + 1}`, category: 'alucobond' }))
 
+const B = import.meta.env.BASE_URL
 const applications = [
-  { title: 'Concesionarios', img: '/img/fachadas-aluminio-bogota.jpg' },
-  { title: 'Bancos y Financieras', img: '/img/fachadas-alucobond-bogota.jpg' },
-  { title: 'Centros Comerciales', img: '/img/fachadas-para-establecimientos-comerciales.jpg' },
-  { title: 'Establecimientos Comerciales', img: '/img/fachadas-para-establecimientos-comerciales-fyr.jpg' },
+  { title: 'Concesionarios', img: B + 'img/fachadas-aluminio-bogota.jpg' },
+  { title: 'Bancos y Financieras', img: B + 'img/fachadas-alucobond-bogota.jpg' },
+  { title: 'Centros Comerciales', img: B + 'img/fachadas-para-establecimientos-comerciales.jpg' },
+  { title: 'Establecimientos Comerciales', img: B + 'img/fachadas-para-establecimientos-comerciales-fyr.jpg' },
 ]
 
 export default function Alucobond() {
@@ -96,7 +97,7 @@ export default function Alucobond() {
 
             <ScrollReveal delay={0.2} className="relative">
               <div className="aspect-[4/5] overflow-hidden rounded-2xl">
-                <img src="/img/aluminio-compuesto-o-alucobond.jpg" alt="Alucobond" className="w-full h-full object-cover transition-transform duration-700 hover:scale-105" />
+                <img src={`${import.meta.env.BASE_URL}img/aluminio-compuesto-o-alucobond.jpg`} alt="Alucobond" className="w-full h-full object-cover transition-transform duration-700 hover:scale-105" />
               </div>
             </ScrollReveal>
           </div>

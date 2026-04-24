@@ -85,7 +85,7 @@ export default function Navbar() {
           {/* Center: Logo */}
           <div className="flex justify-center">
             <Link to="/">
-              <img src="/img/FYR.png" alt="FYR Fachadas y Recubrimientos" className="h-7 w-auto brightness-200" />
+              <img src={`${import.meta.env.BASE_URL}img/FYR.png`} alt="FYR Fachadas y Recubrimientos" className="h-7 w-auto brightness-200" />
             </Link>
           </div>
 
