@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    @apply font-body text-dark bg-white antialiased;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6 { @apply font-heading; }
+
+  img { @apply block max-w-full; }
+
+  #root { width: 100%; }
+}
+
+@layer components {
+  .container-main {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center gap-2 bg-brand-red text-white font-heading font-semibold uppercase tracking-widest text-sm px-8 py-4 rounded-full transition-all duration-300 hover:bg-brand-red-dark hover:gap-3 active:scale-[0.98] whitespace-nowrap;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center gap-2 border-2 border-white text-white font-heading font-semibold uppercase tracking-widest text-sm px-8 py-4 rounded-full transition-all duration-300 hover:bg-white hover:text-dark whitespace-nowrap;
+  }
+
+  .btn-outline-dark {
+    @apply inline-flex items-center gap-2 border-2 border-dark text-dark font-heading font-semibold uppercase tracking-widest text-sm px-8 py-4 rounded-full transition-all duration-300 hover:bg-dark hover:text-white whitespace-nowrap;
+  }
+
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: #0A0A0B; }
+::-webkit-scrollbar-thumb { background: #F20519; border-radius: 3px; }
+
+/* Lightbox lock */
+body.lightbox-open { overflow: hidden; }
+
