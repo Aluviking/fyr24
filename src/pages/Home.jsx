@@ -27,7 +27,7 @@ function HeroSlider() {
       <div className="relative flex-1 min-h-0 rounded-3xl overflow-hidden">
 
         {/* Background image */}
-        <AnimatePresence mode="wait">
+        <AnimatePresence mode="wait" initial={false}>
           <motion.div key={current} className="absolute inset-0"
             initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} transition={{ duration: 1.2 }}>
             <img src={slide.img} alt="" className="w-full h-full object-cover animate-ken-burns" />
@@ -37,7 +37,7 @@ function HeroSlider() {
 
         {/* Center content — leaves room for bottom bar */}
         <div className="absolute inset-0 flex flex-col items-center justify-center text-center px-6 pb-24">
-          <AnimatePresence mode="wait">
+          <AnimatePresence mode="wait" initial={false}>
             <motion.div key={current} className="max-w-4xl mx-auto w-full">
               <motion.span
                 className="inline-block font-body text-[10px] uppercase tracking-[0.35em] text-white/80 mb-6 bg-white/10 backdrop-blur-sm px-5 py-2 rounded-full border border-white/20"
@@ -71,7 +71,7 @@ function HeroSlider() {
         <div className="absolute bottom-3 left-3 right-3 bg-dark/55 backdrop-blur-md rounded-2xl px-5 py-4 flex items-center gap-4">
 
           {/* Project info (hidden on small mobile) */}
-          <AnimatePresence mode="wait">
+          <AnimatePresence mode="wait" initial={false}>
             <motion.div key={current} className="hidden sm:block flex-1 min-w-0"
               initial={{ opacity: 0, x: -8 }} animate={{ opacity: 1, x: 0 }} exit={{ opacity: 0 }} transition={{ duration: 0.4 }}>
               <p className="font-body text-[9px] uppercase tracking-widest text-white/40 mb-0.5">Proyecto</p>
